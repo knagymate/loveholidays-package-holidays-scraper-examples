@@ -1,0 +1,15 @@
+{
+  "search": "Algarve",
+  "departureDate": "2027-04-05",
+  "nights": 7,
+  "adults": 2,
+  "childAges": [
+    5,
+    9
+  ],
+  "kidsFacilities": [
+    "kids_club"
+  ],
+  "sortBy": "popular_for_families",
+  "maxItems": 50
+}

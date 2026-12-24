@@ -1,0 +1,61 @@
+name,address.resort,address.region,starRating,loveholidaysRating,loveholidaysReviewCount,tripadvisorRating,searchType,boardBasis,checkIn,nights,adults,outboundFlight.departureAirport.code,outboundFlight.arrivalAirport.code,outboundFlight.stops,totalPrice,pricePerPerson,hotelPrice,flightPrice,originalTotalPrice,discountPercent,priceCurrency,luggage,market,scrapedAt
+Blue Bay Resort,Aghia Pelagia,Crete,4,4.28,358,4.1,package,Bed and breakfast,2027-05-18,7,2,MAN,HER,1,1218,609,565.54,647.46,1482.46,17.8,GBP,Hand luggage only,GB,2026-12-23
+Akasha Beach Hotel & Spa,Hersonissos,Crete,5,4.62,227,4.6,package,Half board,2027-05-18,7,2,MAN,HER,1,1538,769,885.54,647.46,1850.19,16.9,GBP,Hand luggage only,GB,2026-12-23
+King Minos Retreat Resort & Spa,Hersonissos,Crete,5,4.7,182,4.5,package,Half board,2027-05-18,7,2,MAN,HER,1,1358,679,705.54,647.46,1846.1,26.4,GBP,Hand luggage only,GB,2026-12-23
+Seaside A Lifestyle Resort,Aghia Pelagia,Crete,5,4.65,124,4.3,package,All inclusive,2027-05-18,7,2,MAN,HER,1,2678,1339,2025.54,647.46,2960.46,9.5,GBP,Hand luggage only,GB,2026-12-23
+RG Village Crete,Rethymnon,Crete,5,3.85,511,3.9,package,Half board,2027-05-18,7,2,MAN,CHQ,0,1138,569,533.04,599.96,1212.96,6.2,GBP,Hand luggage only,GB,2026-12-23
+Senseana Sea Side Resort & Aquadventure,Analipsi,Crete,5,4.56,116,4.5,package,All inclusive,2027-05-18,7,2,MAN,HER,1,1958,979,1305.54,647.46,2407.46,18.7,GBP,Hand luggage only,GB,2026-12-23
+The City Green Hotel (Adult only),Hersonissos,Crete,4,3.58,166,4,package,Bed and breakfast,2027-05-18,7,2,MAN,HER,1,898,449,245.54,647.46,1091.95,17.8,GBP,Hand luggage only,GB,2026-12-23
+Infinity Beach,Hersonissos,Crete,4,4.29,79,4.5,package,Half board,2027-05-18,7,2,MAN,HER,1,1118,559,465.54,647.46,1180.46,5.3,GBP,Hand luggage only,GB,2026-12-23
+Stella Island Luxury Resort and Spa,Analipsi,Crete,5,4.86,176,4.7,package,Half board,2027-05-18,7,2,MAN,HER,1,3438,1719,2785.54,647.46,3660.46,6.1,GBP,Hand luggage only,GB,2026-12-23
+Almyrida Village and Waterpark Hotel,Almyrida,Crete,3,3.32,322,3.8,package,Bed and breakfast,2027-05-18,7,2,MAN,CHQ,0,938,469,333.04,599.96,1192.98,21.4,GBP,Hand luggage only,GB,2026-12-23
+Bali Beach and Sofia Village,Bali (Crete),Crete,3,3,185,3.6,package,All inclusive,2027-05-18,7,2,MAN,HER,1,978,489,325.54,647.46,1020.46,4.2,GBP,Hand luggage only,GB,2026-12-23
+Sergios Hotel,Hersonissos,Crete,4,3.88,16,4.1,package,All inclusive,2027-05-18,7,2,MAN,HER,1,1098,549,445.54,647.46,1160.46,5.4,GBP,Hand luggage only,GB,2026-12-23
+Rethymno Village,Adelianos Kampos,Crete,3,4.53,58,3.8,package,All inclusive,2027-05-18,7,2,MAN,CHQ,0,1118,559,513.04,599.96,1192.96,6.3,GBP,Hand luggage only,GB,2026-12-23
+Indigo Inn Casa,Hersonissos,Crete,4,4,90,4,package,Bed and breakfast,2027-05-18,7,2,MAN,HER,1,1118,559,465.54,647.46,1180.46,5.3,GBP,Hand luggage only,GB,2026-12-23
+Minos Imperial Luxury Beach Resort Milatos,Milatos,Crete,5,3.54,486,3.8,package,All inclusive,2027-05-18,7,2,MAN,HER,1,1378,689,725.54,647.46,1460.46,5.6,GBP,Hand luggage only,GB,2026-12-23
+Blue Sea Mediodia,El Arenal,Mallorca,3,3.77,202,,package,Half board,2027-04-26,7,2,DUS,PMI,0,978,489,602.06,375.94,1635.62,40.2,EUR,Mit Handgepäck,DE,2026-12-23
+Guya Wave Hotel,Cala Ratjada,Mallorca,3,4.45,53,,package,Bed and breakfast,2027-04-26,7,2,DUS,PMI,0,818,409,442.06,375.94,1406.15,41.8,EUR,Mit Handgepäck,DE,2026-12-23
+Hotel Oleander,Playa de Palma,Mallorca,3,4.57,68,,package,Bed and breakfast,2027-04-26,7,2,DUS,PMI,0,998,499,622.06,375.94,1583.4,37,EUR,Mit Handgepäck,DE,2026-12-23
+Hipotels Flamenco,Cala Millor,Mallorca,4,4.57,7,,package,Bed and breakfast,2027-04-26,7,2,DUS,PMI,0,1338,669,962.06,375.94,2703.71,50.5,EUR,Mit Handgepäck,DE,2026-12-23
+Caramelo Palma Beach +18,Playa de Palma,Mallorca,3,4.29,52,,package,Bed and breakfast,2027-04-26,7,2,DUS,PMI,0,1518,759,1142.06,375.94,2811.25,46,EUR,Mit Handgepäck,DE,2026-12-23
+Hotel Playa Golf - Adults Only +16,Playa de Palma,Mallorca,4,4.72,25,,package,Bed and breakfast,2027-04-26,7,2,DUS,PMI,0,1578,789,1202.06,375.94,2482.92,36.4,EUR,Mit Handgepäck,DE,2026-12-23
+Alcudiamar Marina Residence,Alcudia,Mallorca,4,5,12,,package,Bed and breakfast,2027-04-26,7,2,DUS,PMI,0,1698,849,1322.06,375.94,2375.47,28.5,EUR,Mit Handgepäck,DE,2026-12-23
+Hotel JS Cape Colom - Adults Only,Porto Colom,Mallorca,3,4.56,155,,package,Room only,2027-04-26,7,2,DUS,PMI,0,1058,529,682.06,375.94,2002.11,47.2,EUR,Mit Handgepäck,DE,2026-12-23
+Globales Cala Vinas,Cala Vinas,Mallorca,4,4.2,5,,package,Bed and breakfast,2027-04-26,7,2,DUS,PMI,0,978,489,602.06,375.94,1807.77,45.9,EUR,Mit Handgepäck,DE,2026-12-23
+Hotel Foners,Playa de Palma,Mallorca,3,4.59,39,,package,Room only,2027-04-26,7,2,DUS,PMI,0,1338,669,962.06,375.94,1886.17,29.1,EUR,Mit Handgepäck,DE,2026-12-23
+Hotel Vibra Palma Cactus,Playa de Palma,Mallorca,4,4.63,19,,package,Bed and breakfast,2027-04-26,7,2,DUS,PMI,0,1418,709,1042.06,375.94,2908.2,51.2,EUR,Mit Handgepäck,DE,2026-12-23
+Ona Luna Park Adults Only,El Arenal,Mallorca,3,4.18,228,,package,Room only,2027-04-26,7,2,DUS,PMI,0,898,449,522.06,375.94,1550.69,42.1,EUR,Mit Handgepäck,DE,2026-12-23
+Fontanellas Playa Aparthotel,Can Pastilla,Mallorca,4,4.58,40,,package,Room only,2027-04-26,7,2,DUS,PMI,0,1298,649,922.06,375.94,2522.32,48.5,EUR,Mit Handgepäck,DE,2026-12-23
+Hotel Vista Sol,Cala Ratjada,Mallorca,2,4.5,2,,package,Room only,2027-04-26,7,2,DUS,PMI,0,718,359,342.06,375.94,1166.58,38.5,EUR,Mit Handgepäck,DE,2026-12-23
+Galaxia Boutique Hotel,Can Picafort,Mallorca,1,4.01,76,,package,Room only,2027-04-26,7,2,DUS,PMI,0,718,359,342.06,375.94,1109.14,35.3,EUR,Mit Handgepäck,DE,2026-12-23
+Sun Club El Dorado,Cala Blava,Majorca,2,3.75,630,3.4,package,All inclusive,2027-05-10,7,2,LGW,PMI,0,578,289,362.06,210.94,623.94,7.4,GBP,Hand luggage only,GB,2026-12-23
+Mariant Hotel,Sa Coma,Majorca,3,4.15,107,3.5,package,All inclusive,2027-05-10,7,2,LGW,PMI,0,718,359,502.06,210.94,783.94,8.4,GBP,Hand luggage only,GB,2026-12-23
+AluaSun Cala Antena,Cales de Majorca,Majorca,3,4.43,93,3.8,package,All inclusive,2027-05-10,7,2,LGW,PMI,0,718,359,502.06,210.94,783.94,8.4,GBP,Hand luggage only,GB,2026-12-23
+Playamar Hotel & Apartments,S'Illot,Majorca,2,3.71,244,3,package,All inclusive,2027-05-10,7,2,LGW,PMI,0,718,359,502.06,210.94,783.94,8.4,GBP,Hand luggage only,GB,2026-12-23
+Club Cala Romani Hotel,Cales de Majorca,Majorca,3,3.94,810,3.5,package,All inclusive,2027-05-10,7,2,LGW,PMI,0,758,379,542.06,210.94,823.94,8,GBP,Hand luggage only,GB,2026-12-23
+Gavimar Cala Gran Costa Del Sur Hotel & Resort,Cala d'Or,Majorca,3,3.9,403,3.6,package,All inclusive,2027-05-10,7,2,LGW,PMI,0,758,379,542.06,210.94,823.94,8,GBP,Hand luggage only,GB,2026-12-23
+BLUESEA Cala Millor,Cala Millor,Majorca,3,3.83,363,3.6,package,All inclusive,2027-05-10,7,2,LGW,PMI,0,758,379,542.06,210.94,823.94,8,GBP,Hand luggage only,GB,2026-12-23
+HSM Canarios Park Hotel,Cales de Majorca,Majorca,3,4.01,252,3.5,package,All inclusive,2027-05-10,7,2,LGW,PMI,0,758,379,542.06,210.94,803.94,5.7,GBP,Hand luggage only,GB,2026-12-23
+MIX Peymar,S'Illot,Majorca,3,3.54,59,3,package,All inclusive,2027-05-10,7,2,LGW,PMI,0,758,379,542.06,210.94,823.94,8,GBP,Hand luggage only,GB,2026-12-23
+BLUESEA Don Jaime,Cala Millor,Majorca,3,3.79,191,3.2,package,All inclusive,2027-05-10,7,2,LGW,PMI,0,778,389,562.06,210.94,843.94,7.8,GBP,Hand luggage only,GB,2026-12-23
+O7 Be Klub (formerly Bellevue Club),Alcudia,Majorca,3,3.79,955,3.5,package,All inclusive,2027-05-10,7,2,LGW,PMI,0,798,399,582.06,210.94,1004.76,20.6,GBP,Hand luggage only,GB,2026-12-23
+BLUESEA Arenal Tower Adults Only,El Arenal,Majorca,3,3.48,237,2.8,package,All inclusive,2027-05-10,7,2,LGW,PMI,0,818,409,602.06,210.94,1142.26,28.4,GBP,Hand luggage only,GB,2026-12-23
+HSM Calas Park Aparthotel,Cales de Majorca,Majorca,3,4.52,79,4.2,package,All inclusive,2027-05-10,7,2,LGW,PMI,0,818,409,602.06,210.94,883.94,7.5,GBP,Hand luggage only,GB,2026-12-23
+O7 Be Klub Family Reef (formerly Bellevue Club),Alcudia,Majorca,0,,,,package,All inclusive,2027-05-10,7,2,LGW,PMI,0,818,409,602.06,210.94,903.94,9.5,GBP,Hand luggage only,GB,2026-12-23
+Hotel Palia Dolce Farniente,Cala d'Or,Majorca,3,4.05,37,3.8,package,All inclusive,2027-05-10,7,2,LGW,PMI,0,838,419,622.06,210.94,903.94,7.3,GBP,Hand luggage only,GB,2026-12-23
+Gran Hotel Bali,Benidorm,Costa Blanca,4,4.01,1403,4,hotel,Room only,2027-04-12,7,2,,,,658,329,658,,,,GBP,,GB,2026-12-23
+Sandos Benidorm Suites,Benidorm,Costa Blanca,4,4.51,290,4.4,hotel,Bed and breakfast,2027-04-12,7,2,,,,772.59,386.3,772.59,,,,GBP,,GB,2026-12-23
+Rosamar Hotel,Benidorm,Costa Blanca,4,4.07,657,3.9,hotel,Bed and breakfast,2027-04-12,7,2,,,,780.11,390.06,780.11,,,,GBP,,GB,2026-12-23
+Flash Hotel – Adults recommended,Benidorm,Costa Blanca,4,4.23,371,4.3,hotel,Half board,2027-04-12,7,2,,,,746.27,373.14,746.27,,,,GBP,,GB,2026-12-23
+Villa Del Mar Hotel,Benidorm,Costa Blanca,4,4.34,319,4.6,hotel,Bed and breakfast,2027-04-12,7,2,,,,918,459,918,,,,GBP,,GB,2026-12-23
+Hotel Bristol,Benidorm,Costa Blanca,4,4.62,541,4.1,hotel,Room only,2027-04-12,7,2,,,,638,319,638,,,,GBP,,GB,2026-12-23
+Benidorm Centre,Benidorm,Costa Blanca,4,4.66,239,4.6,hotel,Bed and breakfast,2027-04-12,7,2,,,,638,319,638,,,,GBP,,GB,2026-12-23
+Flamingo Beach Resort,Benidorm,Costa Blanca,4,4.51,406,4.5,hotel,Bed and breakfast,2027-04-12,7,2,,,,758,379,758,,,,GBP,,GB,2026-12-23
+Primavera Park,Benidorm,Costa Blanca,4,4.79,53,4.2,hotel,Bed and breakfast,2027-04-12,7,2,,,,778,389,778,,,,GBP,,GB,2026-12-23
+Mercure Benidorm,Benidorm,Costa Blanca,4,4.59,162,4.5,hotel,Bed and breakfast,2027-04-12,7,2,,,,718,359,718,,,,GBP,,GB,2026-12-23
+Melia Benidorm,Benidorm,Costa Blanca,4,4.53,480,3.8,hotel,Bed and breakfast,2027-04-12,7,2,,,,758,379,758,,,,GBP,,GB,2026-12-23
+Dynastic Hotel,Benidorm,Costa Blanca,4,4.08,465,3.5,hotel,Room only,2027-04-12,7,2,,,,678,339,678,,,,GBP,,GB,2026-12-23
+Magic Tropical Splash,Benidorm,Costa Blanca,4,4.36,243,4,hotel,Bed and breakfast,2027-04-12,7,2,,,,798,399,798,,,,GBP,,GB,2026-12-23
+Hotel Benidorm East by Pierre & Vacances,Benidorm,Costa Blanca,4,4.17,1057,3.1,hotel,Room only,2027-04-12,7,2,,,,478,239,478,,,,GBP,,GB,2026-12-23
+H10 Porto Poniente,Benidorm,Costa Blanca,4,4.78,49,4.7,hotel,Bed and breakfast,2027-04-12,7,2,,,,1001.21,500.61,1001.21,,,,GBP,,GB,2026-12-23

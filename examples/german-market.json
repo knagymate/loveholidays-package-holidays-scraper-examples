@@ -1,0 +1,10 @@
+{
+  "search": "Mallorca",
+  "market": "DE",
+  "departureDate": "2027-04-26",
+  "nights": 7,
+  "departureAirports": [
+    "DUS"
+  ],
+  "maxItems": 50
+}

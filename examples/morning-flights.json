@@ -1,0 +1,12 @@
+{
+  "search": "Crete",
+  "departureDate": "2027-05-18",
+  "nights": 7,
+  "departureAirports": [
+    "MAN"
+  ],
+  "outboundTimes": [
+    "morning"
+  ],
+  "maxItems": 50
+}

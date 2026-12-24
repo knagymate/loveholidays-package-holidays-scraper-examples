@@ -1,0 +1,9 @@
+{
+  "search": "Costa del Sol",
+  "departureDate": "2027-04-21",
+  "nights": 7,
+  "dateFlexibility": 3,
+  "maxPricePerPerson": 500,
+  "minTripadvisorRating": "4",
+  "maxItems": 50
+}
