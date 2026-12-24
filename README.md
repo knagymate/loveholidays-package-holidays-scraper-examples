@@ -2,20 +2,25 @@
 
 Download package holidays and hotel-only stays on loveholidays for any destination, date and party as JSON, CSV or Excel, with prices, flights and ratings.
 
+loveholidays is an online travel agent that sells beach and city holidays on 10 country sites, from the UK and Ireland to Germany and Poland.
+
 These examples use the [Loveholidays Scraper](https://apify.com/knagymate/loveholidays-scraper), a hosted Actor on Apify. You need a free Apify account and an API token; you don't have to host anything. The repository holds client examples only, the Actor itself runs on Apify.
 
 > **Disclosure:** I am the author and maintainer of this Actor. This project is independent and is not affiliated with or endorsed by loveholidays.
 
 ## What you get
 
-- Total price and price per person for your party, split into hotel and flight
-- Previous price and discount where loveholidays shows one
-- Outbound and return flight: airports, times, stops, airline and flight number
-- Board basis, luggage allowance and lowest deposit
-- Star rating, loveholidays and Tripadvisor ratings with the number of reviews
-- Resort, coordinates and photo links of every hotel
+- **Total price and price per person** for your party (`totalPrice`, `pricePerPerson`)
+- **Hotel and flight part** of the price (`hotelPrice`, `flightPrice`)
+- **Previous price and discount** where loveholidays shows one (`originalTotalPrice`, `discountPercent`)
+- **Outbound and return flight**: airports, times, stops, airline and flight number (`outboundFlight`, `inboundFlight`)
+- **Board basis, luggage** allowance and lowest deposit (`boardBasis`, `luggage`, `lowestDeposit`)
+- **Star rating**, loveholidays and Tripadvisor ratings with the number of reviews (`starRating`, `loveholidaysRating`, `tripadvisorRating`)
+- **Resort, coordinates** and photo links of every hotel (`address`, `location`, `images`)
+- **Flexible dates**, up to 7 days before and after your date (`dateFlexibility`)
+- **Filters** for airport, flight time, board, stars, facilities and price (`departureAirports`, `outboundTimes`, `boardBasis`, `maxPricePerPerson`)
 
-All fields are described in [FIELDS.md](FIELDS.md). [sample/sample.csv](sample/sample.csv) has 60 real rows.
+[FIELDS.md](FIELDS.md) describes every input and output field, with types, defaults and allowed values. [sample/sample.csv](sample/sample.csv) has 60 real rows.
 
 ## Who it is for
 
@@ -102,21 +107,9 @@ python to_csv.py <dataset ID> results.csv
 python to_csv.py <dataset ID> results.xlsx
 ```
 
-## What it costs
-
-You pay per result plus a small start fee. ~1,000 offers ≈ $5.00 on the Free plan.
-
-| Results | Free plan | Gold plan and above, about |
-|---|---|---|
-| 50 offers | $0.25 | $0.10 |
-| 1,000 offers | $5.00 | $2.00 |
-| 10,000 offers | $50.00 | $20.00 |
-
-Prices as of December 2026; the [Store page](https://apify.com/knagymate/loveholidays-scraper) always shows the current ones. The examples stop at 50 offers, and the quick start scripts also set a $0.50 limit per run.
-
 ## Use cases
 
-Paste one of these inputs into the Actor's JSON input in Apify Console, or use it as the input in the scripts above. The dates are examples, so set your own.
+Paste one of these inputs into the Actor's JSON input in Apify Console, or use it as the input in the scripts above. The dates are examples, so set your own. Every example stops at 50 offers or fewer.
 
 | Use case | What it does | Input | Store |
 |---|---|---|---|
@@ -127,13 +120,19 @@ Paste one of these inputs into the Actor's JSON input in Apify Console, or use i
 | Benchmark hotel prices in a resort | Hotel-only prices of 4 star hotels in Benidorm for one week. Run it on a schedule to see how prices move. | [hotel-only-benchmark.json](examples/hotel-only-benchmark.json) | [Run it](https://apify.com/knagymate/loveholidays-scraper) |
 | Get prices of the German site | Packages to Majorca on the German site, in euros and from Düsseldorf. Place names must be in German there: Mallorca. | [german-market.json](examples/german-market.json) | [Run it](https://apify.com/knagymate/loveholidays-scraper) |
 
+## Integrations
+
+- **Make, Zapier and n8n**: send new prices to Google Sheets or Slack, for example when `discountPercent` is high.
+- **Apify API**: start runs and read results from your own code, as in the scripts above.
+- **AI agents**: let an assistant search package holidays through the [Apify MCP server](https://mcp.apify.com).
+
 ## FAQ
 
 **What can I search for?** One destination per run: a country, island, region, city or resort, written in the language of the chosen site. Hotel names and loveholidays links do not work. There are 10 country sites; `market` picks one and sets the currency and the departure airports.
 
 **What are the limits?** `maxItems` is 100 by default and counts offers. Each hotel comes once, with one offer for your date and party. A search returns fewer if fewer hotels match.
 
-**Is the price per person or for everyone?** Both: `totalPrice` is for the whole party and `pricePerPerson` for one person. On UK packages `totalPrice` was 2.50 pounds per person higher than `hotelPrice` plus `flightPrice` in the test runs, so use `totalPrice` for comparisons.
+**Is the price per person or for everyone?** Both: `totalPrice` is for the whole party and `pricePerPerson` for one person. On UK packages `totalPrice` is 2.50 pounds per person higher than `hotelPrice` plus `flightPrice`, so use `totalPrice` for comparisons. Children under 2 are not counted as a person.
 
 **Which fields can be empty?** Hotel-only searches have no flight, luggage or flight price, and showed no discount in the test runs. The German site has HolidayCheck instead of Tripadvisor ratings. Discount fields are empty when there is no previous price.
 
@@ -147,6 +146,10 @@ Paste one of these inputs into the Actor's JSON input in Apify Console, or use i
 
 - [Loveholidays Reviews Scraper](https://apify.com/knagymate/loveholidays-reviews-scraper): full review texts of loveholidays hotels.
 - [TUI Reviews Scraper](https://apify.com/knagymate/tui-reviews-scraper): hotel reviews from TUI with category ratings.
+
+## Support
+
+Found a bug or need another field? Open an issue on the [Issues tab of the Actor](https://apify.com/knagymate/loveholidays-scraper/issues). The [Store page](https://apify.com/knagymate/loveholidays-scraper) also shows the current price.
 
 ## License
 
